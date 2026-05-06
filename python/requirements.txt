@@ -1,0 +1,8 @@
+pdf2docx
+python-docx
+pypdf
+pikepdf
+reportlab
+Pillow
+openpyxl
+python-pptx
